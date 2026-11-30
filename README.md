@@ -14,7 +14,7 @@ Diplômé du baccalauréat en informatique de l'UQTR (2026, concentration scienc
 
 **Le contenu est séparé de l'affichage.** Tous les textes (projets, expériences, cours, profil) sont dans des fichiers de données typés dans `data/`, avec chaque champ en français et en anglais (`titleFr` / `titleEn`, etc.). Les composants ne contiennent pas de texte en dur.
 
-**Les pages sont générées à partir des données.** Les fiches de projets et de cours utilisent des routes dynamiques (`[slug]`) avec `generateStaticParams` et `generateMetadata` : chaque entrée de `data/projects.ts` devient une page statique, avec son titre et sa description pour le référencement, dans les deux langues.
+**Les pages sont générées à partir des données.** Les fiches de projets et de cours utilisent des routes dynamiques (`[slug]`). Celles des projets utilisent en plus `generateStaticParams` et `generateMetadata` : chaque entrée de `data/projects.ts` devient une page statique, avec son titre et sa description pour le référencement, dans les deux langues.
 
 **Ajouter un projet = modifier un seul fichier.** On ajoute une entrée dans `data/projects.ts` (et dans `data/featured-projects.ts` pour l'afficher en accueil), et les versions française et anglaise suivent. Le typage TypeScript empêche d'oublier un champ ou une traduction.
 
