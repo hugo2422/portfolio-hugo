@@ -122,7 +122,7 @@ export const projects: Project[] = [
       "Google Maps",
       "Git"
     ],
-    "links": {},
+    "links": { "github": "https://github.com/hugo2422/citoyen-actif" },
     "statusKey": "completed",
     "currentStateFr": [
       "Application mobile fonctionnelle développée en équipe avec Git (GitLab).",
@@ -354,7 +354,7 @@ export const projects: Project[] = [
       "MongoDB",
       "HTML/CSS"
     ],
-    "links": {},
+    "links": { "github": "https://github.com/hugo2422/depression-data-app" },
     "statusKey": "completed",
     "currentStateFr": [
       "Application de gestion des données et recherche sémantique fonctionnelles.",
@@ -467,7 +467,7 @@ export const projects: Project[] = [
       "YAML",
       "Jupyter"
     ],
-    "links": {},
+    "links": { "github": "https://github.com/hugo2422/ecomos-ai" },
     "statusKey": "in-progress",
     "currentStateFr": [
       "Prototype fonctionnel avec import CSV et correspondance des colonnes.",
@@ -806,7 +806,7 @@ export const projects: Project[] = [
       "EconML",
       "Matplotlib"
     ],
-    "links": {},
+    "links": { "github": "https://github.com/hugo2422/eeg-eye-state" },
     "statusKey": "completed",
     "currentStateFr": [
       "Analyse et rapport terminés en 2026.",
@@ -927,7 +927,7 @@ export const projects: Project[] = [
       "Pandas",
       "Jupyter"
     ],
-    "links": {},
+    "links": { "github": "https://github.com/hugo2422/smoking-sleep-causal-dml" },
     "statusKey": "completed",
     "currentStateFr": [
       "Rapport et code produits.",
