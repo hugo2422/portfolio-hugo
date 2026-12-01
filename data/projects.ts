@@ -411,14 +411,14 @@ export const projects: Project[] = [
     "cover": "/images/projects/ecomos-ai/app.jpg",
     "titleFr": "EcomOS AI",
     "statusFr": "Prototype fonctionnel — En développement",
-    "codeStatusFr": "Code privé (startup en développement)",
-    "taglineFr": "Aide à la décision e-commerce : scoring, recommandations explicables, rapports PDF.",
-    "overviewFr": "Prototype Python/Streamlit bilingue : import CSV, préparation des données, indicateurs commerciaux, scoring par règles YAML et rapports PDF. Les recommandations reposent sur des règles métier ; les connexions directes aux plateformes e-commerce restent une évolution envisagée.",
+    "codeStatusFr": "Code public sur GitHub",
+    "taglineFr": "Aide à la décision e-commerce : scoring, recommandations explicables, synthèse IA (LLM) et rapports PDF.",
+    "overviewFr": "Prototype Python/Streamlit bilingue : import CSV, préparation des données, indicateurs commerciaux, scoring par règles YAML, synthèse rédigée par un LLM (API Claude) et rapports PDF. Les recommandations reposent sur des règles métier ; le LLM ne fait que rédiger à partir des chiffres calculés, et les chiffres qu’il cite sont vérifiés automatiquement ; les connexions directes aux plateformes e-commerce restent une évolution envisagée.",
     "titleEn": "EcomOS AI",
     "statusEn": "Working prototype — In development",
-    "codeStatusEn": "Private code (startup in development)",
-    "taglineEn": "E-commerce decision support: scoring, explainable recommendations, PDF reports.",
-    "overviewEn": "Bilingual Python/Streamlit prototype: CSV import, data preparation, business metrics, YAML rule-based scoring and PDF reports. Recommendations use business rules; direct e-commerce platform integrations remain a planned improvement.",
+    "codeStatusEn": "Public code on GitHub",
+    "taglineEn": "E-commerce decision support: scoring, explainable recommendations, AI (LLM) summary and PDF reports.",
+    "overviewEn": "Bilingual Python/Streamlit prototype: CSV import, data preparation, business metrics, YAML rule-based scoring, an LLM-written summary (Claude API) and PDF reports. Recommendations use business rules; the LLM only writes from computed figures, and the figures it cites are checked automatically; direct e-commerce platform integrations remain a planned improvement.",
     "visionFr": [
       "Rendre la décision quotidienne plus simple : quoi faire aujourd'hui, et pourquoi.",
       "Passer d'un prototype CSV à des données connectées (ex: Shopify) pour un MVP."
@@ -428,7 +428,8 @@ export const projects: Project[] = [
       "Moteur de scoring multi-critères pondéré (marge, volume, rentabilité publicitaire, risque).",
       "Moteur de règles décisionnelles YAML : conditions imbriquées AND/OR, niveaux de priorité (SURVIE, CROISSANCE).",
       "Génération automatique de recommandations contextualisées et de rapports PDF (ReportLab).",
-      "Interface interactive Streamlit pour l'exploration des données et la visualisation des décisions."
+      "Interface interactive Streamlit pour l'exploration des données et la visualisation des décisions.",
+      "Synthèse IA : JSON compact des résultats → prompt contraint → API Claude → contrôle des chiffres cités (garde-fou contre les hallucinations)."
     ],
     "roadmapFr": [
       "Stabiliser le moteur de scoring et la qualité des rapports.",
@@ -444,7 +445,8 @@ export const projects: Project[] = [
       "Weighted multi-criteria scoring engine (margin, volume, ad profitability, risk).",
       "YAML-based decision rule engine: nested AND/OR conditions, priority levels (SURVIVAL, GROWTH).",
       "Automatic generation of contextualized recommendations and PDF reports (ReportLab).",
-      "Streamlit interactive UI for data exploration and decision visualization."
+      "Streamlit interactive UI for data exploration and decision visualization.",
+      "AI summary: compact JSON of results → constrained prompt → Claude API → check of cited figures (hallucination guardrail)."
     ],
     "roadmapEn": [
       "Stabilize scoring engine and report quality.",
@@ -452,9 +454,10 @@ export const projects: Project[] = [
       "Automation and per-store personalization (long-term)."
     ],
     "tags": [
-      "SaaS",
+      "IA",
       "Data",
-      "Python"
+      "Python",
+      "SaaS"
     ],
     "period": "2025 — présent",
     "roleFr": "Concepteur & développeur (prototype SaaS)",
@@ -465,29 +468,32 @@ export const projects: Project[] = [
       "Streamlit",
       "ReportLab",
       "YAML",
+      "API Claude (LLM)",
       "Jupyter"
     ],
     "links": { "github": "https://github.com/hugo2422/ecomos-ai" },
     "statusKey": "in-progress",
     "currentStateFr": [
       "Prototype fonctionnel avec import CSV et correspondance des colonnes.",
-      "Indicateurs, scoring, recommandations par règles YAML et rapports PDF.",
+      "Indicateurs, scoring, recommandations par règles YAML, synthèse IA et rapports PDF.",
       "Historique local des analyses ; validation auprès d’utilisateurs à poursuivre."
     ],
     "currentStateEn": [
       "Working prototype with CSV import and column mapping.",
-      "Metrics, scoring, YAML rule-based recommendations and PDF reports.",
+      "Metrics, scoring, YAML rule-based recommendations, AI summary and PDF reports.",
       "Local analysis history; further user validation planned."
     ],
     "engineeringDecisionsFr": [
       "Moteur de règles YAML pour des recommandations compréhensibles et configurables.",
       "Prototype rapide pour valider la logique métier avant industrialisation.",
-      "ReportLab pour la génération de rapports PDF professionnels sans dépendance externe."
+      "ReportLab pour la génération de rapports PDF professionnels sans dépendance externe.",
+      "Le LLM rédige mais ne calcule pas : les chiffres viennent du pipeline et sont revérifiés après la réponse."
     ],
     "engineeringDecisionsEn": [
       "YAML rule engine for understandable and configurable recommendations.",
       "Fast prototype to validate business logic before industrialization.",
-      "ReportLab for professional PDF report generation without external dependency."
+      "ReportLab for professional PDF report generation without external dependency.",
+      "The LLM writes but does not compute: figures come from the pipeline and are re-checked after the response."
     ],
     "improvementsFr": [
       "Connexion à Shopify ou d'autres sources de données réelles.",
