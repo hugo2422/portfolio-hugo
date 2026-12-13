@@ -173,16 +173,16 @@ export const projects: Project[] = [
   {
     "slug": "ops-system",
     "cover": "/images/projects/ops-system/app.jpg",
-    "titleFr": "Système de gestion d'entreprise — Lucatex SARL",
-    "statusFr": "En production",
+    "titleFr": "Système de gestion d'entreprise — adopté par Lucatex SARL",
+    "statusFr": "Adopté par Lucatex SARL",
     "codeStatusFr": "Code privé (système en production)",
     "taglineFr": "ERP complet en production : opérations, employés, finances, rapports, traçabilité.",
-    "overviewFr": "Application back-end conçue et développée en production pour Lucatex SARL, couvrant l'ensemble des opérations métier : envois d'argent, gestion des employés, modules financiers, rapports journaliers, archivage sécurisé et forum interne.",
-    "titleEn": "Business Management System — Lucatex SARL",
-    "statusEn": "In production",
+    "overviewFr": "Application back-end que j'ai conçue et développée, puis que Lucatex SARL a décidé d'adopter comme système de gestion. Elle couvre l'ensemble des opérations métier : envois d'argent, gestion des employés, modules financiers, rapports journaliers, archivage sécurisé et forum interne.",
+    "titleEn": "Business Management System — adopted by Lucatex SARL",
+    "statusEn": "Adopted by Lucatex SARL",
     "codeStatusEn": "Private code (production system)",
     "taglineEn": "Full ERP in production: operations, employees, finance, reporting, traceability.",
-    "overviewEn": "A backend application designed and developed in production for Lucatex SARL, covering all business operations: money transfers, employee management, financial modules, daily reports, secure archiving, and internal communication.",
+    "overviewEn": "A backend application I designed and developed, which Lucatex SARL then decided to adopt as its management system. It covers all business operations: money transfers, employee management, financial modules, daily reports, secure archiving, and internal communication.",
     "visionFr": [
       "Centraliser toutes les opérations de l'entreprise pour réduire les erreurs manuelles.",
       "Améliorer la traçabilité et la visibilité sur la situation globale en temps réel.",
@@ -243,12 +243,12 @@ export const projects: Project[] = [
     "links": {},
     "statusKey": "in-production",
     "currentStateFr": [
-      "Système utilisé quotidiennement en production par l'équipe opérationnelle de Lucatex SARL.",
+      "Système adopté par Lucatex SARL et utilisé quotidiennement par son équipe opérationnelle.",
       "Tous les modules opérationnels (envois, finances, employés, rapports) déployés.",
       "Évolutions possibles autour du reporting consolidé et de l'audit avancé."
     ],
     "currentStateEn": [
-      "System used daily in production by Lucatex SARL's operational team.",
+      "System adopted by Lucatex SARL and used daily by its operations team.",
       "All operational modules (transfers, finance, employees, reporting) deployed.",
       "Possible improvements around consolidated reporting and advanced audit."
     ],

@@ -334,12 +334,12 @@ export default function UniversityENPage() {
                         </span>
 
                         <h2 className="text-2xl font-semibold tracking-tight md:text-4xl">
-                            Professional experience and field work
+                            Professional experience
                         </h2>
 
                         <p className="max-w-3xl text-white/70">
-                            Alongside my academic journey, I have held practical roles in
-                            professional environments, both in IT support and data analysis.
+                            Alongside my studies, I completed a data analysis internship
+                            in a professional environment.
                         </p>
                     </div>
 

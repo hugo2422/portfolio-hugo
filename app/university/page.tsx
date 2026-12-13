@@ -316,13 +316,12 @@ export default function UniversityPage() {
                         </span>
 
                         <h2 className="text-2xl font-semibold tracking-tight md:text-4xl">
-                            Expériences professionnelles et terrain
+                            Expérience professionnelle
                         </h2>
 
                         <p className="max-w-3xl text-white/70">
-                            En parallèle de ma formation, j’ai occupé des rôles concrets en
-                            environnement professionnel, à la fois dans le support informatique
-                            et dans l’analyse de données.
+                            En parallèle de ma formation, j’ai effectué un stage en analyse de données
+                            en environnement professionnel.
                         </p>
                     </div>
 

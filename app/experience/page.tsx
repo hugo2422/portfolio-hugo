@@ -14,30 +14,29 @@ export default function ExperiencePage() {
                         </span>
 
                         <h1 className="text-3xl font-semibold tracking-tight md:text-5xl">
-                            Expériences professionnelles
+                            Expérience professionnelle
                         </h1>
 
                         <p className="max-w-3xl text-base leading-relaxed text-white/70 md:text-lg">
-                            Une vue structurée de mes expériences en environnement professionnel,
-                            entre support informatique, maintenance, accompagnement utilisateur
-                            et analyse de données orientée décision.
+                            Une vue structurée de mon expérience en environnement professionnel,
+                            orientée analyse de données et aide à la décision.
                         </p>
                     </div>
 
                     <div className="grid gap-4 md:grid-cols-3">
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                            <p className="text-sm text-white/60">Expériences</p>
+                            <p className="text-sm text-white/60">Expérience</p>
                             <p className="mt-2 text-3xl font-semibold">{experiences.length}</p>
                         </div>
 
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
                             <p className="text-sm text-white/60">Axes principaux</p>
-                            <p className="mt-2 text-xl font-semibold">Support IT • Data Analysis</p>
+                            <p className="mt-2 text-xl font-semibold">Analyse de données</p>
                         </div>
 
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
                             <p className="text-sm text-white/60">Positionnement</p>
-                            <p className="mt-2 text-xl font-semibold">Technique + analytique</p>
+                            <p className="mt-2 text-xl font-semibold">Analytique + développement</p>
                         </div>
                     </div>
                 </div>
@@ -46,13 +45,13 @@ export default function ExperiencePage() {
             <div className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
                 <div className="grid gap-4 md:grid-cols-3">
                     <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                        <p className="text-sm text-white/60">Support et maintenance</p>
+                        <p className="text-sm text-white/60">Projet adopté en entreprise</p>
                         <p className="mt-2 text-lg font-medium">
-                            Assistance, diagnostic, résolution
+                            Système de gestion — Lucatex SARL
                         </p>
                         <p className="mt-3 text-sm leading-relaxed text-white/70">
-                            Expérience concrète dans l’installation, la maintenance, le support
-                            technique et l’accompagnement utilisateur.
+                            Une application que j’ai conçue et développée, puis que Lucatex SARL
+                            a décidé d’adopter. <a href="/projects/ops-system" className="underline underline-offset-4">Voir le projet</a>
                         </p>
                     </div>
 
@@ -70,11 +69,11 @@ export default function ExperiencePage() {
                     <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
                         <p className="text-sm text-white/60">Valeur ajoutée</p>
                         <p className="mt-2 text-lg font-medium">
-                            Polyvalence terrain + logique data
+                            Développement + logique data
                         </p>
                         <p className="mt-3 text-sm leading-relaxed text-white/70">
-                            Un profil capable d’intervenir à la fois sur les environnements
-                            techniques et sur l’exploitation analytique des données.
+                            Un profil capable à la fois de construire des applications
+                            et d’exploiter les données pour éclairer les décisions.
                         </p>
                     </div>
                 </div>

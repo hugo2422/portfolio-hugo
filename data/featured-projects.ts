@@ -21,8 +21,8 @@ export const featuredProjects: FeaturedProject[] = [
     "tagEn": "ERP · Spring Boot · In production",
     "titleFr": "Système de gestion d'entreprise",
     "titleEn": "Business Management System",
-    "descFr": "ERP complet conçu, développé et déployé en production pour Lucatex SARL — gestion multi-rôles, modules financiers, envois d'argent, rapports journaliers. Utilisé quotidiennement.",
-    "descEn": "Full ERP designed, built and deployed in production for Lucatex SARL — multi-role management, financial modules, money transfers, daily reports. Used daily.",
+    "descFr": "ERP complet que j'ai conçu et développé, adopté par Lucatex SARL comme système de gestion — gestion multi-rôles, modules financiers, envois d'argent, rapports journaliers. Utilisé quotidiennement.",
+    "descEn": "Full ERP I designed and built, adopted by Lucatex SARL as its management system — multi-role management, financial modules, money transfers, daily reports. Used daily.",
     "hrefFr": "/projects/ops-system",
     "hrefEn": "/en/projects/ops-system",
     "stackPreview": [

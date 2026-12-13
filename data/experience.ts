@@ -23,42 +23,6 @@ export type Experience = {
 
 export const experiences: Experience[] = [
     {
-        "slug": "lucatex-backend",
-        "roleFr": "Développeur logiciel backend — Freelance",
-        "roleEn": "Backend Software Developer — Freelance",
-        "company": "Lucatex SARL",
-        "locationFr": "À distance — Guinée-Bissau",
-        "locationEn": "Remote — Guinea-Bissau",
-        "periodFr": "Juillet 2025 — juillet 2026",
-        "periodEn": "July 2025 — July 2026",
-        "descriptionFr": "Conception, développement et déploiement d’un système de gestion utilisé quotidiennement par l’équipe opérationnelle.",
-        "descriptionEn": "Design, development and deployment of a management system used daily by the operational team.",
-        "missionsFr": [
-            "Analyse des besoins métier et adaptation des fonctionnalités.",
-            "Développement des transferts de caisse, prêts, primes et rapports journaliers.",
-            "Gestion des accès par rôle (employé, patron, administrateur), avec un tableau de bord dédié à chaque rôle.",
-            "Gestion des autorisations, suivi des transactions et verrouillage des journées comptables.",
-            "Déverrouillage ciblé des journées comptables, avec traçabilité des autorisations.",
-            "Maintenance de l’application en production."
-        ],
-        "missionsEn": [
-            "Business requirements analysis and feature adaptation.",
-            "Development of cash transfers, loans, bonuses and daily reporting.",
-            "Role-based access (employee, owner, administrator), with a dedicated dashboard for each role.",
-            "Access management, transaction tracking and accounting day locking.",
-            "Targeted unlocking of accounting days, with authorization traceability.",
-            "Production application maintenance."
-        ],
-        "technologies": [
-            "Java",
-            "Spring Boot",
-            "PostgreSQL",
-            "SQL",
-            "Thymeleaf",
-            "HTML/CSS"
-        ]
-    },
-    {
         "slug": "lucatex-data-analyst",
         "roleFr": "Stagiaire Data Analyst",
         "roleEn": "Data Analyst Intern",
@@ -89,36 +53,6 @@ export const experiences: Experience[] = [
             "Matplotlib",
             "Tableau",
             "Statistics"
-        ]
-    },
-    {
-        "slug": "merveille-tech-support",
-        "roleFr": "Technicien en informatique",
-        "roleEn": "IT Technician",
-        "company": "Merveille Pressing",
-        "locationFr": "Cameroun",
-        "locationEn": "Cameroon",
-        "periodFr": "2019 — 2023",
-        "periodEn": "2019 — 2023",
-        "descriptionFr": "Responsable du support technique, de la maintenance des équipements informatiques et de l’assistance aux utilisateurs dans un environnement professionnel.",
-        "descriptionEn": "Responsible for technical support, maintenance of IT equipment, and assisting users in a professional computing environment.",
-        "missionsFr": [
-            "Installation, configuration et maintenance du matériel et des logiciels.",
-            "Support technique, diagnostic et résolution des incidents informatiques.",
-            "Formation et accompagnement des utilisateurs.",
-            "Gestion des environnements informatiques et assistance opérationnelle."
-        ],
-        "missionsEn": [
-            "Installed, configured, and maintained computer hardware and software.",
-            "Provided technical support, troubleshooting, and incident resolution.",
-            "Trained and assisted users with IT tools and systems.",
-            "Managed IT environments and provided operational support."
-        ],
-        "technologies": [
-            "Windows",
-            "Networking",
-            "Hardware Maintenance",
-            "Technical Support"
         ]
     }
 ];

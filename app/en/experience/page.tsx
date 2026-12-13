@@ -17,26 +17,25 @@ export default function ExperienceENPage() {
                         </h1>
 
                         <p className="max-w-3xl text-base leading-relaxed text-white/70 md:text-lg">
-                            A structured overview of my professional experience across IT support,
-                            maintenance, user assistance, and data analysis focused on practical,
-                            decision-oriented work.
+                            A structured overview of my professional experience, focused on
+                            data analysis and decision support.
                         </p>
                     </div>
 
                     <div className="grid gap-4 md:grid-cols-3">
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                            <p className="text-sm text-white/60">Experiences</p>
+                            <p className="text-sm text-white/60">Experience</p>
                             <p className="mt-2 text-3xl font-semibold">{experiences.length}</p>
                         </div>
 
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
                             <p className="text-sm text-white/60">Main areas</p>
-                            <p className="mt-2 text-xl font-semibold">IT Support • Data Analysis</p>
+                            <p className="mt-2 text-xl font-semibold">Data analysis</p>
                         </div>
 
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
                             <p className="text-sm text-white/60">Positioning</p>
-                            <p className="mt-2 text-xl font-semibold">Technical + analytical</p>
+                            <p className="mt-2 text-xl font-semibold">Analytical + development</p>
                         </div>
                     </div>
                 </div>
@@ -45,13 +44,13 @@ export default function ExperienceENPage() {
             <div className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
                 <div className="grid gap-4 md:grid-cols-3">
                     <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                        <p className="text-sm text-white/60">Support and maintenance</p>
+                        <p className="text-sm text-white/60">Project adopted by a company</p>
                         <p className="mt-2 text-lg font-medium">
-                            Assistance, troubleshooting, resolution
+                            Management system — Lucatex SARL
                         </p>
                         <p className="mt-3 text-sm leading-relaxed text-white/70">
-                            Hands-on experience in installation, maintenance, technical support,
-                            and user assistance in professional environments.
+                            An application I designed and built, which Lucatex SARL then
+                            decided to adopt. <a href="/en/projects/ops-system" className="underline underline-offset-4">View the project</a>
                         </p>
                     </div>
 
@@ -69,11 +68,11 @@ export default function ExperienceENPage() {
                     <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
                         <p className="text-sm text-white/60">Added value</p>
                         <p className="mt-2 text-lg font-medium">
-                            Field versatility + data logic
+                            Development + data logic
                         </p>
                         <p className="mt-3 text-sm leading-relaxed text-white/70">
-                            A profile able to contribute both in technical environments
-                            and in analytical, data-driven contexts.
+                            A profile able both to build applications
+                            and to use data to inform decisions.
                         </p>
                     </div>
                 </div>
