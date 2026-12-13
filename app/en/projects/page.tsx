@@ -22,7 +22,7 @@ export default async function ProjectsPageEN({searchParams}: {searchParams: Prom
                     My <span className="gradient-text">projects</span>
                 </h1>
                 <p className="max-w-2xl text-base leading-relaxed text-white/55">
-                    Academic, professional, and personal projects — data science, applied AI, analytics and software development.
+                    Academic, professional, and personal projects — software development, data science and applied AI.
                 </p>
                 <div className="mt-2 flex flex-wrap gap-3">
                     {[

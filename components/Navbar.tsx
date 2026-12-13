@@ -153,7 +153,7 @@ function NavbarContents() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold leading-none text-white">Hugo Tekeng</p>
-                  <p className="mt-0.5 text-[10px] text-white/40">{isEN ? "Data science & applied AI" : "Science des données & IA appliquée"}</p>
+                  <p className="mt-0.5 text-[10px] text-white/40">{isEN ? "Software · Data · Applied AI" : "Logiciel · Données · IA appliquée"}</p>
                 </div>
               </div>
               <button

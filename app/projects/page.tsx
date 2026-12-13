@@ -24,7 +24,7 @@ export default async function ProjectsPage({searchParams}: {searchParams: Promis
                     Mes <span className="gradient-text">projets</span>
                 </h1>
                 <p className="max-w-2xl text-base leading-relaxed text-white/55">
-                    Projets académiques, professionnels et personnels — science des données, IA appliquée, analyse et développement logiciel.
+                    Projets académiques, professionnels et personnels — développement logiciel, science des données et IA appliquée.
                 </p>
 
                 {/* Stats */}

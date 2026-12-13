@@ -21,7 +21,7 @@ export default function NowPage() {
 
                 <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
                     <p className="text-sm text-white/60">Apprentissage</p>
-                    <p className="mt-2 text-white/85">Science des données, IA appliquée et préparation aux certifications</p>
+                    <p className="mt-2 text-white/85">Développement logiciel, science des données, IA appliquée et préparation aux certifications</p>
                 </div>
             </div>
         </section>

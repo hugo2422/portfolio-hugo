@@ -2,11 +2,11 @@ export const profile = {
   "fr": {
     "name": "Armel Hugo Tekeng",
     "location": "Trois-Rivières, QC",
-    "headline": "Science des données & IA appliquée | Python · SQL · Machine learning | Diplômé de l’UQTR",
+    "headline": "Développement logiciel · Science des données · IA appliquée | Java · Python · SQL | Diplômé de l’UQTR",
     "hero": {
       "badge": "Diplômé en 2026 · À la recherche d’un emploi junior",
-      "title": "Science des données & IA appliquée",
-      "subtitle": "Diplômé du baccalauréat en informatique de l’UQTR, concentration en science des données, je combine mathématiques appliquées, analyse de données et apprentissage automatique pour éclairer les décisions.",
+      "title": "Développement logiciel, science des données & IA appliquée",
+      "subtitle": "Diplômé du baccalauréat en informatique de l’UQTR, je conçois des applications fiables, j’analyse et je modélise les données, et j’intègre l’IA là où elle apporte une vraie valeur.",
       "ctas": {
         "primary": "Me contacter",
         "secondary": "Voir mes projets",
@@ -17,11 +17,11 @@ export const profile = {
       "title": "À propos",
       "paragraphs": [
         "Diplômé du baccalauréat en informatique de l’UQTR en 2026, concentration en science des données, je suis également titulaire d’une licence en mathématiques appliquées de l’Université de Dschang (2023).",
-        "Mon domaine principal est la science des données : préparation et exploration des données, modélisation statistique, apprentissage automatique, inférence causale et visualisation. Le développement Python et Java soutient la mise en œuvre de mes analyses et applications.",
+        "Mon profil réunit trois domaines complémentaires. En développement logiciel, je conçois des applications Java / Spring Boot, Python et TypeScript, des API aux interfaces. En science des données, je prépare et explore les données, je les modélise (statistiques, apprentissage automatique, inférence causale) et je présente les résultats clairement.",
         "Mon intérêt pour l’intelligence artificielle se concrétise dans des projets d’apprentissage automatique, d’apprentissage profond et de recherche sémantique. Je m’attache à comparer les modèles, à documenter leurs limites et à relier leurs résultats à un besoin réel.",
         "J’ai conçu et développé un système de gestion que Lucatex SARL a décidé d’adopter et utilise chaque jour. Mes projets universitaires et personnels comprennent aussi une application Android, une application Flask/MongoDB, une étude EEG et le prototype e-commerce EcomOS AI.",
         "J’aime comprendre les besoins des utilisateurs, construire des solutions utiles et expliquer ce que les données permettent réellement de conclure, y compris leurs limites.",
-        "Je recherche en priorité un poste junior en science des données, en modélisation ou en analyse de données/BI. Mes compétences en développement logiciel complètent ce profil pour construire des solutions exploitables."
+        "Je recherche un poste junior en développement logiciel, en science des données ou en IA appliquée, où je peux à la fois construire des applications fiables et tirer des données des résultats utiles."
       ]
     },
     "contact": {
@@ -32,11 +32,11 @@ export const profile = {
   "en": {
     "name": "Armel Hugo Tekeng",
     "location": "Trois-Rivières, QC",
-    "headline": "Data science & applied AI | Python · SQL · Machine learning | UQTR graduate",
+    "headline": "Software development · Data science · Applied AI | Java · Python · SQL | UQTR graduate",
     "hero": {
       "badge": "2026 graduate · Seeking junior opportunities",
-      "title": "Data science & applied AI",
-      "subtitle": "A UQTR Computer Science graduate with a concentration in Data Science, I combine applied mathematics, data analysis and machine learning to inform decisions.",
+      "title": "Software development, data science & applied AI",
+      "subtitle": "A UQTR Computer Science graduate, I build reliable applications, analyze and model data, and integrate AI where it adds real value.",
       "ctas": {
         "primary": "Contact me",
         "secondary": "View projects",
@@ -47,11 +47,11 @@ export const profile = {
       "title": "About",
       "paragraphs": [
         "I graduated from UQTR in 2026 with a bachelor’s degree in Computer Science, concentration in Data Science. I also hold a degree in Applied Mathematics from the University of Dschang (2023).",
-        "My primary field is data science: data preparation and exploration, statistical modeling, machine learning, causal inference and visualization. Python and Java development support the implementation of my analyses and applications.",
+        "My profile brings together three complementary areas. In software development, I build Java / Spring Boot, Python and TypeScript applications, from APIs to user interfaces. In data science, I prepare and explore data, model it (statistics, machine learning, causal inference) and present the results clearly.",
         "My interest in artificial intelligence takes shape in machine learning, deep learning and semantic search projects. I focus on comparing models, documenting their limitations and connecting their outputs to a real need.",
         "I designed and built a management system that Lucatex SARL decided to adopt and uses every day. My academic and personal projects also include an Android app, a Flask/MongoDB application, an EEG study and the EcomOS AI e-commerce prototype.",
         "I enjoy understanding user needs, building useful applications and explaining what data can support, including the limits of the results.",
-        "My priority is a junior role in data science, modeling or data/BI analysis. My software development skills complement this focus by helping me build usable solutions."
+        "I am looking for a junior role in software development, data science or applied AI, where I can both build reliable applications and turn data into useful results."
       ]
     },
     "contact": {

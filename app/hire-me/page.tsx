@@ -23,7 +23,7 @@ export default function HireMePage() {
                     <span className="gradient-text">d&apos;un emploi</span>
                 </h1>
                 <p className="max-w-2xl text-base leading-relaxed text-white/55 sm:text-lg">
-                    Diplômé du baccalauréat en informatique de l’UQTR en 2026, concentration en science des données, je recherche en priorité un poste junior en science des données, en modélisation ou en analyse de données/BI.
+                    Diplômé du baccalauréat en informatique de l’UQTR en 2026, concentration en science des données, je recherche un poste junior en développement logiciel, en science des données ou en IA appliquée.
                 </p>
             </div>
 
@@ -39,7 +39,7 @@ export default function HireMePage() {
 
                 <div className="card-premium rounded-2xl p-5">
                     <p className="text-xs font-semibold uppercase tracking-wider text-white/35">Rôles ciblés</p>
-                    <p className="mt-3 font-medium text-white/85">Science des données · Modélisation · Analyse de données / BI</p>
+                    <p className="mt-3 font-medium text-white/85">Développement logiciel · Science des données · IA appliquée</p>
                 </div>
 
                 <div className="card-premium rounded-2xl p-5">
@@ -88,11 +88,11 @@ export default function HireMePage() {
                             desc: "Pipeline de données, ML (classification, régression, clustering, PCA), visualisation et reporting analytique.",
                         },
                         {
-                            icon: "📱",
-                            title: "Mobile Android",
-                            desc: "Architecture MVVM, Firebase, Room, Google Maps. Application fonctionnelle développée en équipe et géolocalisée.",
+                            icon: "🤖",
+                            title: "IA appliquée",
+                            desc: "Intégration d’API de LLM (API Claude) avec contrôle des chiffres cités, Transformer en PyTorch et recherche sémantique par embeddings.",
                         },
-                    ].sort((a, b) => Number(b.title === "Science des données" || b.title === "Data science") - Number(a.title === "Science des données" || a.title === "Data science")).map((item) => (
+                    ].map((item) => (
                         <div key={item.title} className="card-premium rounded-2xl p-5">
                             <span className="text-2xl">{item.icon}</span>
                             <h3 className="mt-3 font-semibold text-white/90">{item.title}</h3>
