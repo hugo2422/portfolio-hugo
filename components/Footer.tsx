@@ -33,7 +33,7 @@ export default function Footer() {
               { href: "/services", label: "Services" },
               { href: "/projects",   label: en?"Projects":"Projets"  },
               { href: "/about",      label: en?"About":"À propos" },
-              { href: "/experience", label: en?"Experience":"Expérience" },
+              { href: "/experience", label: en?"In business":"En entreprise" },
               { href: "/hire-me",    label: en?"Open to work":"Emploi"   },
               { href: "/contact",    label: "Contact"  },
             ].map((l) => (

@@ -1,5 +1,23 @@
-import { experiences } from "../../data/experience";
+import Link from "next/link";
 
+const features = [
+    {
+        title: "Envois d’argent",
+        text: "Envois classiques et Xpress avec contrôle des limites et archivage mensuel automatique.",
+    },
+    {
+        title: "Modules financiers",
+        text: "Rapports journaliers, transferts de caisse, prêts, primes, retraits et gestion des manquants.",
+    },
+    {
+        title: "Accès par rôle",
+        text: "Authentification, permissions et tableau de bord dédié pour l’employé, le patron et l’administrateur.",
+    },
+    {
+        title: "Contrôle et traçabilité",
+        text: "Verrouillage des journées comptables, déverrouillage ciblé et révocable, trace complète des autorisations.",
+    },
+];
 
 export default function ExperiencePage() {
     return (
@@ -10,145 +28,71 @@ export default function ExperiencePage() {
                 <div className="relative flex flex-col gap-6">
                     <div className="flex flex-col gap-4">
                         <span className="inline-flex w-fit rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-sm text-white/70">
-                            Parcours professionnel
+                            Réalisation en entreprise
                         </span>
 
                         <h1 className="text-3xl font-semibold tracking-tight md:text-5xl">
-                            Expérience professionnelle
+                            Projet adopté en entreprise
                         </h1>
 
                         <p className="max-w-3xl text-base leading-relaxed text-white/70 md:text-lg">
-                            Une vue structurée de mon expérience en environnement professionnel,
-                            orientée analyse de données et aide à la décision.
+                            J’ai conçu et développé un système de gestion d’entreprise que Lucatex SARL
+                            a décidé d’adopter. Son équipe l’utilise chaque jour pour ses opérations,
+                            ses finances et ses rapports.
                         </p>
                     </div>
 
                     <div className="grid gap-4 md:grid-cols-3">
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                            <p className="text-sm text-white/60">Expérience</p>
-                            <p className="mt-2 text-3xl font-semibold">{experiences.length}</p>
+                            <p className="text-sm text-white/60">Période</p>
+                            <p className="mt-2 text-xl font-semibold">2025 — 2026</p>
                         </div>
 
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                            <p className="text-sm text-white/60">Axes principaux</p>
-                            <p className="mt-2 text-xl font-semibold">Analyse de données</p>
+                            <p className="text-sm text-white/60">Mon rôle</p>
+                            <p className="mt-2 text-xl font-semibold">Concepteur et développeur back-end</p>
                         </div>
 
                         <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                            <p className="text-sm text-white/60">Positionnement</p>
-                            <p className="mt-2 text-xl font-semibold">Analytique + développement</p>
+                            <p className="text-sm text-white/60">Technologies</p>
+                            <p className="mt-2 text-xl font-semibold">Java · Spring Boot · PostgreSQL</p>
                         </div>
                     </div>
                 </div>
             </div>
 
             <div className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
-                <div className="grid gap-4 md:grid-cols-3">
-                    <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                        <p className="text-sm text-white/60">Projet adopté en entreprise</p>
-                        <p className="mt-2 text-lg font-medium">
-                            Système de gestion — Lucatex SARL
-                        </p>
-                        <p className="mt-3 text-sm leading-relaxed text-white/70">
-                            Une application que j’ai conçue et développée, puis que Lucatex SARL
-                            a décidé d’adopter. <a href="/projects/ops-system" className="underline underline-offset-4">Voir le projet</a>
-                        </p>
-                    </div>
-
-                    <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                        <p className="text-sm text-white/60">Analyse de données</p>
-                        <p className="mt-2 text-lg font-medium">
-                            Exploration, visualisation, prévision
-                        </p>
-                        <p className="mt-3 text-sm leading-relaxed text-white/70">
-                            Expérience appliquée en Python, visualisation, tableaux de bord
-                            et analyse statistique orientée décision.
-                        </p>
-                    </div>
-
-                    <div className="rounded-2xl border border-white/10 bg-black/20 p-5">
-                        <p className="text-sm text-white/60">Valeur ajoutée</p>
-                        <p className="mt-2 text-lg font-medium">
-                            Développement + logique data
-                        </p>
-                        <p className="mt-3 text-sm leading-relaxed text-white/70">
-                            Un profil capable à la fois de construire des applications
-                            et d’exploiter les données pour éclairer les décisions.
-                        </p>
-                    </div>
+                <h2 className="text-xl font-semibold tracking-tight md:text-2xl">Ce que couvre le système</h2>
+                <div className="mt-6 grid gap-4 md:grid-cols-2">
+                    {features.map((f) => (
+                        <div key={f.title} className="rounded-2xl border border-white/10 bg-black/20 p-5">
+                            <p className="text-lg font-medium">{f.title}</p>
+                            <p className="mt-2 text-sm leading-relaxed text-white/70">{f.text}</p>
+                        </div>
+                    ))}
                 </div>
-            </div>
 
-            <div className="flex flex-col gap-8">
-                {experiences.map((experience, index) => (
-                    <div key={experience.slug} className="flex gap-4 md:gap-6">
-                        <div className="hidden md:flex md:flex-col md:items-center">
-                            <div className="mt-2 h-3 w-3 rounded-full bg-white/80" />
-                            {index < experiences.length - 1 && (
-                                <div className="mt-2 h-full w-px bg-white/10" />
-                            )}
-                        </div>
+                <p className="mt-6 text-sm leading-relaxed text-white/60">
+                    Le code reste privé, car le système est utilisé en production. Le dépôt GitHub présente
+                    le projet, son architecture et ses fonctionnalités.
+                </p>
 
-                        <div className="flex-1 overflow-hidden rounded-3xl border border-white/10 bg-white/5">
-                            <div className="border-b border-white/10 p-6 md:p-8">
-                                <div className="flex flex-col gap-4">
-                                    <div className="flex flex-wrap gap-2">
-                                        <span className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-sm text-white/80">
-                                            {experience.company}
-                                        </span>
-                                        <span className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-sm text-white/80">
-                                            {experience.locationFr}
-                                        </span>
-                                        <span className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-sm text-white/80">
-                                            {experience.periodFr}
-                                        </span>
-                                    </div>
-
-                                    <div className="flex flex-col gap-2">
-                                        <h2 className="text-2xl font-semibold tracking-tight md:text-3xl">
-                                            {experience.roleFr}
-                                        </h2>
-                                        <p className="max-w-3xl text-white/70">{experience.descriptionFr}</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div className="grid gap-6 p-6 md:grid-cols-2 md:p-8">
-                                <div className="flex flex-col gap-3">
-                                    <p className="text-sm font-medium text-white/60">
-                                        Missions principales
-                                    </p>
-
-                                    <ul className="space-y-3 text-white/80">
-                                        {experience.missionsFr.map((mission, missionIndex) => (
-                                            <li key={missionIndex} className="flex items-start gap-3">
-                                                <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-white/60" />
-                                                <span className="leading-relaxed">{mission}</span>
-                                            </li>
-                                        ))}
-                                    </ul>
-                                </div>
-
-                                <div className="flex flex-col gap-3">
-                                    <p className="text-sm font-medium text-white/60">
-                                        Technologies / environnement
-                                    </p>
-
-                                    <div className="flex flex-wrap gap-2">
-                                        {experience.technologies.map((tech, techIndex) => (
-                                            <span
-                                                key={techIndex}
-                                                className="rounded-full border border-white/15 bg-black/20 px-3 py-1.5 text-sm text-white/80 transition hover:border-white/25 hover:bg-white/10"
-                                            >
-                                                {tech}
-                                            </span>
-                                        ))}
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                ))}
+                <div className="mt-6 flex flex-wrap gap-3">
+                    <Link
+                        href="/projects/ops-system"
+                        className="rounded-full bg-white px-5 py-2.5 text-sm font-medium text-black transition hover:bg-white/90"
+                    >
+                        Voir l’étude de cas →
+                    </Link>
+                    <a
+                        href="https://github.com/hugo2422/systeme-gestion-lucatex"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm text-white/80 transition hover:border-white/25 hover:bg-white/10"
+                    >
+                        Présentation sur GitHub ↗
+                    </a>
+                </div>
             </div>
         </section>
     );

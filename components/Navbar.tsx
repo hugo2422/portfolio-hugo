@@ -25,7 +25,7 @@ function NavbarContents() {
     { href: `${base}/services`, label: "Services" },
     { href: `${base}/about`,      label: isEN ? "About"      : "À propos"   },
     { href: `${base}/projects`,   label: isEN ? "Projects"   : "Projets"    },
-    { href: `${base}/experience`, label: isEN ? "Experience" : "Expérience" },
+    { href: `${base}/experience`, label: isEN ? "In business" : "En entreprise" },
     { href: `${base}/university`, label: isEN ? "University" : "Parcours"   },
     { href: `${base}/certifications`, label: isEN ? "Learning" : "Certifications" },
     { href: `${base}/hire-me`,    label: isEN ? "Open to work" : "Emploi"   },

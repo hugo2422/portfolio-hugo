@@ -85,7 +85,7 @@ export default function HireMePage() {
                         {
                             icon: "📊",
                             title: "Science des données",
-                            desc: "Pipeline de données, ML (classification, régression, clustering, PCA), visualisation et reporting analytique. Expérience chez Lucatex SARL (stage data analyst).",
+                            desc: "Pipeline de données, ML (classification, régression, clustering, PCA), visualisation et reporting analytique.",
                         },
                         {
                             icon: "📱",

@@ -240,7 +240,7 @@ export const projects: Project[] = [
       "HTML/CSS",
       "Thymeleaf"
     ],
-    "links": {},
+    "links": { "github": "https://github.com/hugo2422/systeme-gestion-lucatex" },
     "statusKey": "in-production",
     "currentStateFr": [
       "Système adopté par Lucatex SARL et utilisé quotidiennement par son équipe opérationnelle.",
