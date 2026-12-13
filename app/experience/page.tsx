@@ -1,4 +1,22 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+const ogTitle = "Système de gestion d’entreprise — adopté par Lucatex SARL";
+const ogDescription = "Application de gestion (Java / Spring Boot) conçue et développée par Armel Hugo Tekeng, puis adoptée par Lucatex SARL et utilisée chaque jour en production.";
+
+export const metadata: Metadata = {
+  title: `${ogTitle} | Armel Hugo Tekeng`,
+  description: ogDescription,
+  alternates: { canonical: "https://www.hugotekeng.com/experience" },
+  openGraph: {
+    title: ogTitle,
+    description: ogDescription,
+    url: "https://www.hugotekeng.com/experience",
+    type: "website",
+    locale: "fr_CA",
+    images: [{ url: "https://www.hugotekeng.com/images/projects/ops-system/og.jpg", width: 1200, height: 627, alt: "Écran de connexion du système de gestion adopté par Lucatex SARL" }],
+  },
+};
 
 const features = [
     {

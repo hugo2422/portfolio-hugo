@@ -1,4 +1,22 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+const ogTitle = "Business management system — adopted by Lucatex SARL";
+const ogDescription = "Management application (Java / Spring Boot) designed and built by Armel Hugo Tekeng, then adopted by Lucatex SARL and used every day in production.";
+
+export const metadata: Metadata = {
+  title: `${ogTitle} | Armel Hugo Tekeng`,
+  description: ogDescription,
+  alternates: { canonical: "https://www.hugotekeng.com/en/experience" },
+  openGraph: {
+    title: ogTitle,
+    description: ogDescription,
+    url: "https://www.hugotekeng.com/en/experience",
+    type: "website",
+    locale: "en_CA",
+    images: [{ url: "https://www.hugotekeng.com/images/projects/ops-system/og.jpg", width: 1200, height: 627, alt: "Sign-in screen of the management system adopted by Lucatex SARL" }],
+  },
+};
 
 const features = [
     {
